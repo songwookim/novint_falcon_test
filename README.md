@@ -45,3 +45,4 @@ VS Code에서는 `.vscode/tasks.json`의 **build_current_cpp** 태스크로 현�
 - [libnifalcon (원본)](https://github.com/libnifalcon/libnifalcon) — Novint Falcon 오픈소스 드라이버
 - [Novint Falcon Wikipedia](https://en.wikipedia.org/wiki/Novint_Technologies#Falcon) — 하드웨어 개요
 - [Stamper Kinematics 논문](http://libnifalcon.wiki.sourceforge.net/space/content/wiki/KinematicsPage) — FalconKinematicStamper 참고 자료
+- [libnifalcon 원본 README](doc/libnifalcon_original_README.asciidoc) — 라이브러리 구성, 빌드 요구사항, 포함된 예제 프로그램 등 상세 문서
