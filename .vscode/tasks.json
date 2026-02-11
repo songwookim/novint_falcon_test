@@ -1,0 +1,58 @@
+{
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "build_falcon_getForce_example",
+            "command": "g++ -std=c++14 -g -O2 -DLIBNIFALCON_USE_LIBUSB -I${workspaceFolder}/include ${workspaceFolder}/examples/falcon_songwoo_test/falcon_getForce_example.cpp ${workspaceFolder}/src/core/FalconDevice.cpp ${workspaceFolder}/src/core/FalconFirmware.cpp ${workspaceFolder}/src/util/FalconCLIBase.cpp ${workspaceFolder}/src/cpp-optparse/OptionParser.cpp ${workspaceFolder}/src/comm/FalconCommLibUSB.cpp ${workspaceFolder}/src/firmware/FalconFirmwareNovintSDK.cpp ${workspaceFolder}/src/kinematic/FalconKinematicStamper.cpp -o ${workspaceFolder}/build/bin/falcon_getForce_example -lpthread $(pkg-config --libs --cflags libusb-1.0)",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": "build",
+            "detail": "Builds the falcon_getForce_example for debugging."
+        },
+        {
+            "type": "shell",
+            "label": "build_current_cpp",
+            "command": "bash",
+            "args": [
+                "-c",
+                "set -e; mkdir -p ${workspaceFolder}/build/bin; SRC='${file}'; NAME=$(basename \"$SRC\" .cpp); echo Building $NAME; g++ -std=c++14 -g -O2 -DLIBNIFALCON_USE_LIBUSB -I${workspaceFolder}/include $SRC ${workspaceFolder}/src/core/FalconDevice.cpp ${workspaceFolder}/src/core/FalconFirmware.cpp ${workspaceFolder}/src/util/FalconCLIBase.cpp ${workspaceFolder}/src/cpp-optparse/OptionParser.cpp ${workspaceFolder}/src/comm/FalconCommLibUSB.cpp ${workspaceFolder}/src/firmware/FalconFirmwareNovintSDK.cpp ${workspaceFolder}/src/kinematic/FalconKinematicStamper.cpp $(pkg-config --cflags --libs libusb-1.0) -lpthread -o ${workspaceFolder}/build/bin/$NAME"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": "build",
+            "detail": "Build active C++ file into build/bin/<name>"
+        },
+        {
+            "type": "cppbuild",
+            "label": "C/C++: gcc 활성 파일 빌드",
+            "command": "/usr/bin/gcc",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "${file}",
+                "-o",
+                "${fileDirname}/${fileBasenameNoExtension}"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "디버거에서 생성된 작업입니다."
+        }
+    ],
+    "version": "2.0.0"
+}

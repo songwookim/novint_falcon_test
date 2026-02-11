@@ -1,0 +1,6 @@
+build*
+
+# VS Code 캐시 (설정 파일은 유지)
+.vscode/browse.vc.db
+.vscode/browse.vc.db-shm
+.vscode/browse.vc.db-wal

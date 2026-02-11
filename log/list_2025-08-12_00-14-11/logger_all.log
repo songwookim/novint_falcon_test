@@ -1,0 +1,44 @@
+[0.044s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'list', '-p', '--base-paths', '/home/songwoo/Desktop/work_dir/libnifalcon']
+[0.044s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='list', build_base='build', ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['/home/songwoo/Desktop/work_dir/libnifalcon'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], topological_order=False, names_only=False, paths_only=True, topological_graph=False, topological_graph_dot=False, topological_graph_density=False, topological_graph_legend=False, topological_graph_dot_cluster=False, topological_graph_dot_include_skipped=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x713d61f528f0>, verb_extension=<colcon_package_information.verb.list.ListVerb object at 0x713d61f51e40>, main=<bound method ListVerb.main of <colcon_package_information.verb.list.ListVerb object at 0x713d61f51e40>>, mixin_verb=('list',))
+[0.118s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.118s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.118s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.118s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.118s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.118s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/songwoo/Desktop/work_dir/libnifalcon'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extensions ['ignore', 'ignore_ament_install']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extension 'ignore'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extension 'ignore_ament_install'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extensions ['colcon_pkg']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extension 'colcon_pkg'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extensions ['colcon_meta']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extension 'colcon_meta'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extensions ['ros']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extension 'ros'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extensions ['cmake', 'python']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extension 'cmake'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extension 'python'
+[0.130s] DEBUG:colcon.colcon_core.package_identification:Package '/home/songwoo/Desktop/work_dir/libnifalcon' with type 'cmake' and name 'LIBNIFALCON'
+[0.130s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.043s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'list', '-p', '--base-paths', '/home/songwoo/Desktop/work_dir/libnifalcon', '--log-base', '/dev/null']
+[0.043s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='list', build_base='build', ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['/home/songwoo/Desktop/work_dir/libnifalcon', '--log-base', '/dev/null'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], topological_order=False, names_only=False, paths_only=True, topological_graph=False, topological_graph_dot=False, topological_graph_density=False, topological_graph_legend=False, topological_graph_dot_cluster=False, topological_graph_dot_include_skipped=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7f1535702890>, verb_extension=<colcon_package_information.verb.list.ListVerb object at 0x7f1535701de0>, main=<bound method ListVerb.main of <colcon_package_information.verb.list.ListVerb object at 0x7f1535701de0>>, mixin_verb=('list',))
+[0.115s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.115s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.115s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.115s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.115s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.115s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/songwoo/Desktop/work_dir/libnifalcon', '/home/songwoo/Desktop/work_dir/libnifalcon/--log-base', '/dev/null'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extensions ['ignore', 'ignore_ament_install']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extension 'ignore'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extension 'ignore_ament_install'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extensions ['colcon_pkg']
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extension 'colcon_pkg'
+[0.115s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extensions ['colcon_meta']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extension 'colcon_meta'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extensions ['ros']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extension 'ros'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extensions ['cmake', 'python']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extension 'cmake'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(/home/songwoo/Desktop/work_dir/libnifalcon) by extension 'python'
+[0.126s] DEBUG:colcon.colcon_core.package_identification:Package '/home/songwoo/Desktop/work_dir/libnifalcon' with type 'cmake' and name 'LIBNIFALCON'
+[0.126s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
